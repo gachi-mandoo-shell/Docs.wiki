@@ -18,9 +18,6 @@
     - #include <unistd.h>
 - int **close**(int fd);
     - #include <unistd.h>
-
----
-
 - pid_t **fork**(void);
     - #include <unistd.h>
     - 프로세스를 호출하고자 할 때 사용
@@ -44,6 +41,8 @@
     - 해당 pid만을 기다림
 
 ---
+---
+(아직 찾아보지 못한 함수들 !)
 
 - signal
 - kill
