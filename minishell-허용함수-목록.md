@@ -3,6 +3,12 @@
 ##### (사용해야 할 헤더나 기본적 동작들을 스터디하고, 해당 페이지에 정렬하여 정리할 목적으로 운용합니다)
 
 
+
+---
+---
+(조금 찾아본 함수들!)
+
+
 - int **printf**(const char *format, ...);
     - #incldue <stdio.h>
 - void ***malloc**(size_t size);
