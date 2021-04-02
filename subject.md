@@ -1,6 +1,10 @@
 Minishell
 As beautiful as a shell
+
 요약: 이번 프로젝트의 목표는 간단한 셸을 만드는 것입니다. 맞아요. 당신만의 작은 bash나 zsh이요. 프로세스나 파일 디스크립터에 대해 아주 많이 배우게 될 겁니다. 
+
+<img width="830" alt="스크린샷 2021-04-02 오후 7 32 33" src="https://user-images.githubusercontent.com/68274420/113408379-38d44d80-93ea-11eb-94f0-a931eb981086.png">
+
 
 당신의 셸은
 
