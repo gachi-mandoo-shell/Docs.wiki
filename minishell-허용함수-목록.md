@@ -123,7 +123,6 @@
     - 자동으로 발생된 에러에 대한 번호가 저장됨
 
 ---
-
 - int **isatty**(int fd);
     - #include <unistd.h>
     - 파일 지정자(fd)가 터미널에 연결되어 있는지 확인
@@ -153,6 +152,7 @@
 
 ---
 
+(터미널 관련 정보를 받아오는 함수라고 추측중... ㅜ)
 - int **tgetent**(const char *bp, char *name);
     - #include <curses.h>
     - #include <term.h>
