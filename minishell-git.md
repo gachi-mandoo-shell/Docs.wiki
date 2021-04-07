@@ -7,3 +7,5 @@
 [4. 개행없이 한 글자씩 입력받는 getch()만들기](https://hyeonski.tistory.com/5)
 
 [5. termcap 라이브러리를 이용한 커서 제어](https://hyeonski.tistory.com/6)
+
+[6. pipe, pipeline](https://architectophile.tistory.com/9)
