@@ -26,6 +26,8 @@
 <img width="662" alt="Screen_Shot_2021-04-09_at_6 41 27_PM" src="https://user-images.githubusercontent.com/68274420/114165695-c7574a80-9967-11eb-93b6-4d3b72699e36.png">
 
 
+---
+
 ## /usr/sbin
 
 → `/bin`과 유사한 역할을 한다. 콘솔에서 확장된 프로그램이 들어간다. `/bin`과 가장 큰 차이점은 general-system-wide 범위에서 사용가능 하다는 점이다. 이에 속하는 바이너리 파일로는 `sudo` 명령어, `vi` 명령어 등이 위치한다.
