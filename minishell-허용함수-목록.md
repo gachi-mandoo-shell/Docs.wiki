@@ -81,7 +81,7 @@
 
 - int **execve**(const char *filename, char *const argv[], char *const envp[]);
     - #include <unistd.h>
-    - 실행 가능한 파일인 filename의 싫행코드를 현재 프로세스에 적재하여 실행시킨다.
+    - 실행 가능한 파일인 filename의 실행코드를 현재 프로세스에 적재하여 실행시킨다.
     - argv : filename에 들어가는 인자목록, envp : 환경변수 목록
 - int **dup**(int fd);
     - #include <unistd.h>
