@@ -81,7 +81,22 @@ echo -n "This is an example" | cat -e > file1 | cat < file1 > file2
 tokenization
 
 ```json
-["echo", "-n", "This is an example", "|", "cat", "-e", ">", "file1", "|", "cat", "<", "file1", ">", "file2"]
+[
+  "echo",
+  "-n",
+  "This is an example",
+  "|",
+  "cat",
+  "-e",
+  ">",
+  "file1",
+  "|",
+  "cat",
+  "<",
+  "file1",
+  ">",
+  "file2"
+]
 ```
 
 lexer
