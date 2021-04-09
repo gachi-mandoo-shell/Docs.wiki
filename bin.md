@@ -19,11 +19,11 @@
 
 → `/bin`과 같은 역할을 한다. 그러나 실행하기 위해서는 root 권한이 필요하다
 
+<img width="662" alt="Screen_Shot_2021-04-09_at_6 41 27_PM" src="https://user-images.githubusercontent.com/68274420/114165695-c7574a80-9967-11eb-93b6-4d3b72699e36.png">
+
 ### /bin과 /sbin의 차이
 
 큰 차이는 없지만 `/sbin`안에 들어있는 프로그램이 일반 user들이 잘 쓰지 않는 System 관리를 위한 것이라는 점이 다르다. (그리고 `/sbin`을 실행하기 위해서는 root 권한이 필요하다)
-
-<img width="662" alt="Screen_Shot_2021-04-09_at_6 41 27_PM" src="https://user-images.githubusercontent.com/68274420/114165695-c7574a80-9967-11eb-93b6-4d3b72699e36.png">
 
 
 ---
