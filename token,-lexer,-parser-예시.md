@@ -31,25 +31,25 @@ echo "\"hello wolrd!\"" ; touch helloworld
 ```json
 [
   {
-    "type": COMMAND,
+    "type": "COMMAND",
     "value": "echo"
   },
-	{
-		"type": ARG,
-		"value": "\"hello world!\""
-	},
-	{
-		"type": SPLIT,
-		"value": ";"
-	},
-	{
-		"type": COMMAND,
-		"value": "touch"
-	},
-	{
-		"type": ARG,
-		"value": "helloworld"
-	}
+  {
+    "type": "ARG",
+    "value": "\"hello world!\""
+  },
+  {
+    "type": "SPLIT",
+    "value": ";"
+  },
+  {
+    "type": "COMMAND",
+    "value": "touch"
+  },
+  {
+    "type": "ARG",
+    "value": "helloworld"
+  }
 ]
 ```
 
@@ -57,20 +57,16 @@ echo "\"hello wolrd!\"" ; touch helloworld
 
 ```json
 [
-	{
-    "type": EXECVE,
-		"command": "echo",
-		"args": [
-			"\"hello world!\""
-		]
-	},
-	{
-    "type": EXECVE,
-		"command": "touch",
-		"args": [
-			"helloworld"
-		]
-	}
+  {
+    "type": "EXECVE",
+    "command": "echo",
+    "args": ["\"hello world!\""]
+  },
+  {
+    "type": "EXECVE",
+    "command": "touch",
+    "args": ["helloworld"]
+  }
 ]
 ```
 
@@ -92,63 +88,64 @@ lexer
 
 ```json
 [
-	{
-		"type": COMMAND,
-		"value": "echo"
-	},
-	{
-		"type": ARG,
-		"value": "-n"
-	},
-	{
-		"type": ARG,
-		"value": "This is an example"
-	},
   {
-    "type": PIPE,
-    "value": "|",
+    "type": "COMMAND",
+    "value": "echo"
   },
   {
-    "type": COMMAND,
-    "value": "cat",
+    "type": "ARG",
+    "value": "-n"
   },
   {
-    "type": ARG,
-    "value": "-e",
-  },
-	{
-    "type": REDIRECT,
-    "value": ">",
+    "type": "ARG",
+    "value": "This is an example"
   },
   {
-    "type": FILE,
-    "value": "file1",
-  },
-  {
-    "type": PIPE,
+    "type": "PIPE",
     "value": "|"
   },
   {
-    "type": COMMAND,
+    "type": "COMMAND",
     "value": "cat"
   },
   {
-    "type": REDIRECT,
+    "type": "ARG",
+    "value": "-e"
+  },
+  {
+    "type": "REDIRECT",
+    "value": ">"
+  },
+  {
+    "type": "FILE",
+    "value": "file1"
+  },
+  {
+    "type": "PIPE",
+    "value": "|"
+  },
+  {
+    "type": "COMMAND",
+    "value": "cat"
+  },
+  {
+    "type": "REDIRECT",
     "value": "<"
   },
   {
-    "type": FILE,
-    "vlaue": "file1",
+    "type": "FILE",
+    "vlaue": "file1"
   },
   {
-    "type": REDIRECT,
+    "type": "REDIRECT",
     "vlaue": ">"
   },
   {
-    "type": FILE,
+    "type": "FILE",
     "valaue": "file2"
   }
 ]
+
 ```
 
 parser
