@@ -1,8 +1,8 @@
 exam04 의 microshell로 minishell의 기본 구조, pipe에 대한 아이디어를 얻을 수 있다는 소문을 듣고!
 microshell 공유합니다 :)
 
-# link : https://github.com/Glagan/42-exam-rank-04/blob/master/microshell/microshell.c
-### subject
+### link : https://github.com/Glagan/42-exam-rank-04/blob/master/microshell/microshell.c
+## subject
 Assignment name  : microshell
 Expected files   : *.c *.h
 Allowed functions: malloc, free, write, close, fork, waitpid, signal, kill, exit, chdir, execve, dup, dup2, pipe, strcmp, strncmp
